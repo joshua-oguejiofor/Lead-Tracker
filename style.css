@@ -1,6 +1,4 @@
-* {
-    box-sizing: border-box;
-}
+* {box-sizing: border-box;}
 
 body {
     margin: 0;
@@ -29,35 +27,50 @@ button {
     cursor: pointer;
 }
 
-button:hover {
-    background-color: rgb(11, 115, 11);
-}
-
 #delete-btn {
     background-color: aliceblue;
     color: green;
     border: 1px solid rgb(122, 140, 122);
 }
 
-#delete-btn:hover {
-    background-color: rgb(225, 232, 238);
-}
-
-ul {
-    margin-top: 20px;
-    padding-left: 0;
+#status-el {
+    min-height: 18px;
+    margin: 6px 0 0;
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(83, 12, 7);
 }
 
 li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
     margin-top: 6px;
     list-style: none;
 }
 
-a {
-    color: rgb(81, 117, 81);
-    overflow-wrap: anywhere;
+.delete-item-btn {
+    width: auto;
+    margin-top: 0;
+    padding: 2px 7px;
+    background-color: transparent;
+    color: rgb(160, 40, 40);
+    border: 1px solid rgb(200, 160, 160);
+    font-size: 12px;
 }
 
-a:hover {
-    color: red;
+.delete-item-btn:hover {
+    background-color: rgb(250, 225, 225);
+    color: rgb(120, 20, 20);
 }
+
+#delete-btn:hover {background-color: rgb(225, 232, 238);}
+
+ul {margin-top: 20px; padding-left: 0;}
+
+a {color: rgb(81, 117, 81); overflow-wrap: anywhere;}
+
+a:hover {color: rgb(54, 2, 2);}
+
+button:hover {background-color: rgb(11, 115, 11);}
