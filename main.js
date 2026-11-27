@@ -50,7 +50,7 @@ function saveLead(url) {
     storage.setItem("myLeads", JSON.stringify(myLeads))
     render(myLeads)
     inputEl.value = ''
-    showStatus("Tab saved.")
+    showStatus("Lead saved.")
     return true
 }
 
